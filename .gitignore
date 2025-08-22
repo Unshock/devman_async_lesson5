@@ -1,3 +1,6 @@
 .venv
 .wip
 .idea
+
+*.history
+*.log
